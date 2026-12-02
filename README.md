@@ -1,12 +1,12 @@
 # jedha-data-scientist-lead-bloc3--fraud-detection-project
-Ce dépôt contient les livrables de la certification AIA RNCP38777 / BC03 (*Automatic Fraud Detection* Project).
+Ce dépôt contient les livrables de la certification AIA RNCP38777 / BC03 (projet Jedha *Automatic Fraud Detection*).
 
 Contenu : 
 - `specs/` :
     - les consignes de l'examen :
         - `aia-certification--bc03.pdf`
     - les spécifications initiale du projet :
-        - `fraud-project--automtic-fraud-detection.pdf`
+        - `fraud-project--automatic-fraud-detection.pdf`
 - `deliverables/`: 
     - check-liste des documents à fournir :
         - `fraud-project--deliverables-checklist.pdf`
