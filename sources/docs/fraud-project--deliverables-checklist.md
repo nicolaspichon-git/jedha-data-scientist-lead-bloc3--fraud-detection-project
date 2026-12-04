@@ -6,7 +6,7 @@ tags:
   - _2026
   - aia
   - aia/bc03
-  - fraud-detection-project
+  - fraud-project
 ---
 
 *AUTOMATIC FRAUD DETECTION* PROJECT
